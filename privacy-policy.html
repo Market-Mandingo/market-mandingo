@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market Mandingo — Privacy Policy</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#0B0F17;color:#E6E6E6;margin:0;padding:24px;max-width:800px;margin:auto;line-height:1.55}
+  h1{color:#FFD700;margin-top:0}
+  h2{color:#FFD700;margin-top:32px;border-bottom:1px solid #333;padding-bottom:6px}
+  a{color:#7FD3C9}
+  code{background:#1a1f2c;padding:2px 6px;border-radius:4px}
+  .meta{color:#888;font-size:0.9em}
+  ul{padding-left:22px}
+  .back{display:inline-block;margin-bottom:20px;color:#7FD3C9;text-decoration:none}
+</style>
+</head>
+<body>
+<a class="back" href="javascript:history.back()">← Back to app</a>
+<h1>Market Mandingo Privacy Policy</h1>
+<p class="meta">Effective: May 2026 · Last updated: May 24, 2026 · Publisher: Einstein Electric LLC, Sacramento, CA, USA · Contact: <a href="mailto:privacy@einsteinelectric.com">privacy@einsteinelectric.com</a> · Public copy: <a href="https://99problems.github.io/market-mandingo/privacy-policy.html">99problems.github.io/market-mandingo</a></p>
+
+<h2>1. Summary</h2>
+<p>Market Mandingo ("the app") is an offline-first local marketplace. We deliberately minimize data collection. The vast majority of your data — leads, listings, conversations, transactions — stays on <strong>your device only</strong>, in your browser's <code>localStorage</code>. We do not run a backend account system; there is no server-side profile, no email/password signup, and no cross-device sync unless you explicitly export your data.</p>
+
+<h2>2. What we collect</h2>
+<ul>
+  <li><strong>Approximate &amp; precise location</strong> (only when you tap "Use My Location" or post a listing). Used to show nearby listings and tag your post with city/state. Never transmitted to our servers. Permission: <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code>.</li>
+  <li><strong>Photos you choose to attach to listings.</strong> Stored on-device. Moderated locally on-device via an ONNX model. Not uploaded to our servers.</li>
+  <li><strong>Google Play Billing purchase tokens</strong> (only if you subscribe to Premium). Handled by the Google Play Billing Library; we receive the purchase token solely to unlock features on this device. We do not aggregate, sell, or share purchase data.</li>
+  <li><strong>AdMob advertising identifier</strong> (only when ads are shown to free-tier users posting their 6th–15th listing in a month). Used by Google AdMob for ad serving and frequency capping. See <a href="https://support.google.com/admob/answer/6128543">Google AdMob's data disclosure</a>. Permission: <code>com.google.android.gms.permission.AD_ID</code>.</li>
+  <li><strong>Network state</strong> (to detect if we can reach the optional remote API). Permission: <code>ACCESS_NETWORK_STATE</code>.</li>
+</ul>
+
+<h2>3. What we do NOT collect</h2>
+<ul>
+  <li>No name, email, or password. The app has no signup.</li>
+  <li>No contacts, SMS, call logs, calendar, microphone, or camera (other than user-chosen photo attachments).</li>
+  <li>No background location.</li>
+  <li>No health, financial, biometric, or sensitive personal info.</li>
+  <li>No analytics SDK, no Firebase Analytics, no Crashlytics, no third-party tracking.</li>
+</ul>
+
+<h2>4. How data is stored &amp; protected</h2>
+<p>All app data is stored locally in your device's app sandbox (<code>localStorage</code>). Android Auto Backup is <strong>disabled</strong> (<code>allowBackup=false</code> + custom data extraction rules) so your marketplace data is not copied to Google Drive or transferred across devices.</p>
+
+<h2>5. Sharing</h2>
+<p>We do not sell, rent, share, or transfer your personal data to third parties. The only data leaving your device is:</p>
+<ul>
+  <li>Google Play Billing transactions (to Google, when you subscribe).</li>
+  <li>Anonymous AdMob ad requests (to Google), only when serving a rewarded ad.</li>
+  <li>Listing/lead content you explicitly publish to the peer-to-peer marketplace — visible to other Market Mandingo users on the same mesh by design (it's a marketplace).</li>
+</ul>
+
+<h2>6. Children</h2>
+<p>Market Mandingo is not directed to children under 13 and we do not knowingly collect data from them. If you believe a child has used the app, contact us and we will assist with data removal.</p>
+
+<h2>7. Your rights — Account &amp; Data Deletion</h2>
+<p>Because there is no server account, deleting your data means clearing the app's local storage. You have two options:</p>
+<ul>
+  <li><strong>In-app:</strong> Open the menu → <em>Settings → Privacy &amp; Data → Delete All My Data</em>. This wipes every <code>mm_*</code> key (profile, leads, listings, conversations, transactions, agreements, credits) from this device immediately.</li>
+  <li><strong>OS-level:</strong> Android Settings → Apps → Market Mandingo → Storage → "Clear storage". Same effect.</li>
+</ul>
+<p>You may also email <a href="mailto:privacy@einsteinelectric.com">privacy@einsteinelectric.com</a> to request confirmation. Subscriptions are managed via your Google Play account; cancel at <a href="https://play.google.com/store/account/subscriptions">play.google.com/store/account/subscriptions</a>.</p>
+
+<h2>8. Security</h2>
+<p>Sensitive operations (Google Play purchase verification) use Google's official Billing Library over TLS. Local data is sandboxed by Android. We do not run a backend that could be breached.</p>
+
+<h2>9. Changes</h2>
+<p>If we materially change this policy, we will update the "Last updated" date and notify users via an in-app banner the next time they open the app.</p>
+
+<h2>10. Contact</h2>
+<p>Einstein Electric LLC<br>Sacramento, CA, USA<br>Email: <a href="mailto:privacy@einsteinelectric.com">privacy@einsteinelectric.com</a></p>
+
+</body>
+</html>
